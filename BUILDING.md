@@ -42,7 +42,7 @@ cp include/tensorflow/c/c_api_experimental.h external/tensorflow/include/tensorf
 cp include/tensorflow/c/eager/c_api.h external/tensorflow/include/tensorflow/c/eager/c_api.h
 ```
 #### For CUDA compatible vesion
-You have to download tensorflow from the sources and afet running **configuring** bazel, do the following
+You have to download tensorflow from the sources and after **configuring** bazel, do the following
 ```Console
 bazel build //tensorflow:libtensorflow.so
 
