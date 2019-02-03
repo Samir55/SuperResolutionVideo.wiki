@@ -1,5 +1,3 @@
-# Building
-
 ## Dependencies
 ### From apt-get
 
@@ -52,4 +50,12 @@ cp tensorflow/bazel-bin/tensorflow/libtensorflow_framework.so external/tensorflo
 cp tensorflow/tensorflow/c/c_api.h external/tensorflow/include/tensorflow/c/c_api.h
 cp tensorflow/tensorflow/c/c_api_experimental.h external/tensorflow/include/tensorflow/c/c_api_experimental.h
 cp tensorflow/tensorflow/c/eager/c_api.h external/tensorflow/include/tensorflow/c/eager/c_api.h
+```
+
+## Building
+```Console
+mkdir build 
+cd build 
+cmake ..
+make
 ```
